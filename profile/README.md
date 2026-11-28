@@ -1,6 +1,6 @@
 # AuraOne
 
-AuraOne is a human data company for AI teams and a workflow service for enterprises. It supplies expert judgment, speech, physical-world data and checked workflows.
+AuraOne provides training data, agent tasks, RL environments, and model evaluations for AI labs, plus managed and integrated AI workflows for enterprises.
 
 Website: https://auraone.ai
 Company facts: https://auraone.ai/company/facts
